@@ -2,5 +2,18 @@
   "$schema": "https://charm.land/crush.json",
   "lsp": {
     "gopls": {}
+  },
+  "models": {
+    "minimax": {
+      "provider": "openai",
+      "api_key_env": "MINIMAX_API_KEY",
+      "base_url": "https://api.minimax.chat/v1",
+      "models": [
+        {
+          "name": "minimax-text-01",
+          "display_name": "MiniMax Text 01"
+        }
+      ]
+    }
   }
 }
